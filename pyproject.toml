@@ -12,6 +12,7 @@ description = "Query metadata from sdists / bdists / installed packages"
 readme = {file = "README.rst", content-type = "text/x-rst"}
 requires-python = ">=3.11"
 keywords = ["distribution", "sdist", "installed", "metadata"]
+license = "MIT"
 license-files = [
     "LICENSE.txt",
 ]

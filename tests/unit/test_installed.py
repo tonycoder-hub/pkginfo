@@ -188,3 +188,12 @@ def test_installed_namespaced_pkg_installed_via_pth(manky):
     assert(installed.metadata_version == '1.0')
     assert(installed.package is manky)
     assert(installed.package_name == 'namespaced.manky')
+
+
+def test_installed_pkginfo_license_expression():
+    from pkginfo import Installed
+
+    installed = Installed('pkginfo')
+
+    assert(installed.license_expression == 'MIT')
+    assert(list(installed.license_file) == ['LICENSE.txt'])
